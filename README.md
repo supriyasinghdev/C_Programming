@@ -1,102 +1,153 @@
-# C Programming Practice
+<div align="center">
 
-![C](https://img.shields.io/badge/Language-C-blue.svg)
-![Status](https://img.shields.io/badge/Status-Learning-success.svg)
-![License](https://img.shields.io/badge/License-Open%20Source-lightgrey.svg)
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,10,30,50&height=220&section=header&text=C%20Programming%20Practice&fontSize=52&fontAlignY=38&desc=Learn%20C%20through%20simple%2C%20hands-on%20examples&descFontSize=20&descAlignY=62&fontColor=ffffff" width="100%" alt="C Programming Practice banner" />
 
-`C_Programming` repository C language की शुरुआती प्रैक्टिस और basic problem-solving programs का collection है। हर file एक अलग concept या exercise पर आधारित है।
+<p>
+  <img src="https://img.shields.io/badge/Language-C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C language" />
+  <img src="https://img.shields.io/badge/Level-Beginner-10b981?style=for-the-badge" alt="Beginner level" />
+  <img src="https://img.shields.io/badge/License-Open%20Source-lightgrey?style=for-the-badge" alt="Open source" />
+</p>
 
-## 📚 Programs
+<p>
+  <a href="#topics-covered">Topics</a> •
+  <a href="#compile-and-run-a-program">Compile a Program</a> •
+  <a href="#repository-structure">Repository Structure</a> •
+  <a href="#contributing">Contribute</a>
+</p>
+
+</div>
+
+## Overview
+
+**C_Programming** is a beginner-friendly collection of basic C programs. Each source file demonstrates a small programming concept or a simple problem-solving exercise.
+
+The repository currently contains seven C programs covering output, input, factorial calculation, student marks, loops, tables, and summation.
+
+## Topics Covered
+
+- Basic input and output
+- Variables and data types
+- Conditional statements
+- `for` and `while` loops
+- Arithmetic operations
+- Factorial calculation
+- Marks and percentage calculation
+- Multiplication tables
+- Summation of a number sequence
+
+## Programs
 
 | File | Description |
-| --- | --- |
-| [`Question1.c`](Question1.c) | "Hello, World!" print करता है |
-| [`Question2.c`](Question2.c) | किसी positive integer का factorial निकालता है |
-| [`Question3.c`](Question3.c) | तीन subjects के marks, total और percentage calculate करता है और pass/fail result दिखाता है |
-| [`Question4.c`](Question4.c) | 1 से 10 तक numbers print करता है |
-| [`Question5.c`](Question5.c) | किसी number की multiplication table generate करता है |
-| [`Question6.c`](Question6.c) | 1 से दिए गए number तक की sum calculate करता है |
-| [`Question7.c`](Question7.c) | `while` loop का उपयोग करके 1 से 10 तक numbers print करता है |
+|---|---|
+| [`Question1.c`](./Question1.c) | Prints `Hello, World!` |
+| [`Question2.c`](./Question2.c) | Calculates the factorial of a positive integer |
+| [`Question3.c`](./Question3.c) | Calculates total marks and percentage for three subjects, then determines pass or fail |
+| [`Question4.c`](./Question4.c) | Prints numbers from 1 to 10 using a loop |
+| [`Question5.c`](./Question5.c) | Generates the multiplication table of a given number |
+| [`Question6.c`](./Question6.c) | Calculates the sum of numbers from 1 to a given number |
+| [`Question7.c`](./Question7.c) | Prints numbers from 1 to 10 using a `while` loop |
 
-Repository में `.exe` files भी included हैं; इन्हें Windows पर run किया जा सकता है।
+Each C program has a corresponding `.exe` file for Windows. The source files should be used for cross-platform practice and modification.
 
-## 🛠️ Requirements
+## Compile and Run a Program
 
-- A C compiler, जैसे [GCC](https://gcc.gnu.org/)
-- Windows, Linux, या macOS terminal
-- VS Code या कोई अन्य code editor (optional)
+### Requirements
 
-## ▶️ Run a Program
+Install a C compiler such as GCC or Clang:
 
-Repository clone करें:
+- **Windows:** Install MinGW-w64 or Microsoft Visual Studio Build Tools
+- **Ubuntu/Debian:** `sudo apt install build-essential`
+- **macOS:** `xcode-select --install`
+
+### Clone the Repository
 
 ```bash
 git clone https://github.com/supriyasinghdev/C_Programming.git
 cd C_Programming
 ```
 
-किसी C program को compile और run करें:
+### Using GCC
+
+Compile `Question1.c`:
 
 ```bash
 gcc Question1.c -o Question1
-./Question1
 ```
 
-Windows पर:
+Run the program:
 
-```powershell
-gcc Question1.c -o Question1.exe
+```bash
+# Linux or macOS
+./Question1
+
+# Windows PowerShell
 .\Question1.exe
 ```
 
-कोई दूसरा program run करने के लिए filename बदलें:
+Replace `Question1.c` with another source filename to compile a different program:
 
 ```bash
 gcc Question5.c -o Question5
 ./Question5
 ```
 
-## 🧠 Topics Covered
+For additional compiler warnings, use:
 
-- Basic input and output
-- Variables and data types
-- Arithmetic operations
-- `for` loop
-- `while` loop
-- Conditional statements
-- Factorial and sum calculation
-- Multiplication tables
-- Marks and percentage calculation
+```bash
+gcc -Wall -Wextra -Wpedantic -std=c11 Question1.c -o Question1
+```
 
-## 📁 Repository Structure
+## Repository Structure
 
 ```text
 C_Programming/
 ├── Question1.c
+├── Question1.exe
 ├── Question2.c
+├── Question2.exe
 ├── Question3.c
+├── Question3.exe
 ├── Question4.c
+├── Question4.exe
 ├── Question5.c
+├── Question5.exe
 ├── Question6.c
+├── Question6.exe
 ├── Question7.c
+├── Question7.exe
 └── README.md
 ```
 
-## 🤝 Contribute
+## Contributing
 
-Suggestions और improvements welcome हैं। किसी नए exercise को add करने के लिए:
+Contributions are welcome. To contribute:
 
-1. Repository को fork करें
-2. नई branch बनाएं
-3. Clean और readable C code add करें
-4. Pull request submit करें
+1. Fork the repository.
+2. Create a feature branch:
 
-## 👤 Author
+   ```bash
+   git checkout -b feature/add-new-program
+   ```
+
+3. Add clear, readable C code.
+4. Use consistent formatting and comments.
+5. Compile the program with warnings enabled.
+6. Open a pull request describing your change.
+
+## Author
 
 **Supriya Singh**
 
 - GitHub: [@supriyasinghdev](https://github.com/supriyasinghdev)
 
-## 📄 License
+## License
 
-This project is open for learning and practice. आप इसे educational purposes के लिए freely use, study और modify कर सकते हैं।
+This repository is intended for learning and practice. You may use, study, and modify the programs for educational purposes.
+
+<div align="center">
+
+If this repository helped you learn C, consider giving it a star.
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,10,30,50&height=100&section=footer" width="100%" alt="Footer banner" />
+
+</div>
