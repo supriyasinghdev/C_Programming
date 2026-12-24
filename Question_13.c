@@ -1,4 +1,4 @@
-#include <stdio.h>[]
+#include <stdio.h>
 int main()
 {
   // n stores user input, factorial initialized to 1
